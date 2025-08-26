@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6230701439255057302
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2179751080501533238}
+  - component: {fileID: 9016335317944767906}
+  m_Layer: 0
+  m_Name: HISPlayerUIHelper
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2179751080501533238
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6230701439255057302}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9016335317944767906
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6230701439255057302}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78fb0142fd255084a83c08de598b202f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  UI:
+  - {fileID: 0}
+  - {fileID: 0}
+  playSprite: {fileID: 21300000, guid: c00b479e76f8f8749be23fd412e94a3d, type: 3}
+  pauseSprite: {fileID: 21300000, guid: f445dd123df9a7b46a5995dd69691819, type: 3}
+  restartSprite: {fileID: 21300000, guid: 1d1e4114aa0106746b1b2e2a7d392690, type: 3}
+  muteSprite: {fileID: 21300000, guid: f6225244deff3694eb5ff6a34082db5f, type: 3}
+  unmuteSprite: {fileID: 21300000, guid: 60d0daa1d033b3e478f9571c15c552c2, type: 3}
+  playPauseButton:
+  - {fileID: 0}
+  - {fileID: 0}
+  muteButton:
+  - {fileID: 0}
+  - {fileID: 0}
+  restartButton:
+  - {fileID: 0}
+  - {fileID: 0}
+  seekBar:
+  - {fileID: 0}
+  - {fileID: 0}
+  generalErrorText: {fileID: 0}
+  errorText:
+  - {fileID: 0}
+  - {fileID: 0}
+  currTimeText:
+  - {fileID: 0}
+  - {fileID: 0}
+  totalTimeText:
+  - {fileID: 0}
+  - {fileID: 0}
+  speedRateText:
+  - {fileID: 0}
+  - {fileID: 0}

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: fd2a738e4193f46478bc5f1f0f47175e
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 288103
+  packageName: Video Player with Hosting
+  packageVersion: 4.7.1
+  assetPath: Packages/com.hisplayer.hisplayersdk/HISPlayer/Plugins/Android/mainTemplate_20_21_22.gradle
+  uploadId: 769673

@@ -1,0 +1,19 @@
+{
+    "name": "HISPlayer.Editor",
+    "rootNamespace": "",
+    "references": [
+        "UnityEditor",
+        "HISPlayer.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

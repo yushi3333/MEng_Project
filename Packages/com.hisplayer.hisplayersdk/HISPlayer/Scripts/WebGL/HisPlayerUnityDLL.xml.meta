@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 3e88c760b3c8145d9b67949a2f2f4c49
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 288103
+  packageName: Video Player with Hosting
+  packageVersion: 4.7.1
+  assetPath: Packages/com.hisplayer.hisplayersdk/HISPlayer/Scripts/WebGL/HisPlayerUnityDLL.xml
+  uploadId: 769673

@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1975514615833820992
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 65184177898340979}
+  - component: {fileID: 5816754729719169331}
+  m_Layer: 0
+  m_Name: HISPlayerController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &65184177898340979
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1975514615833820992}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5816754729719169331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1975514615833820992}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 457e970a3940a4053a7476f3dc0eae02, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  multiStreamProperties:
+  - id: 1981beeb-c444-4da9-bf4a-5d4fe0c66dd1
+    renderMode: 2
+    material: {fileID: 0}
+    rawImage: {fileID: 0}
+    renderTexture: {fileID: 0}
+    url:
+    - https://api.hisplayer.com/media/hisplayer/72b02aa5-82dc-401a-9554-053e6228a725/master.m3u8?contentKey=nJy3HUbd
+    urlMimeTypes: 
+    autoPlay: 1
+    loopPlayback: 1
+    autoTransition: 0
+    adsProperties: []
+    startingBitrate: 0
+    customBitrate: 0
+    trackBitrateRange: {x: 0, y: 0}
+    customMaxSize: 0
+    resolutionMaxSize: {x: 0, y: 0}
+    customMinSize: 0
+    resolutionMinSize: {x: 0, y: 0}
+    manifestTimeout: 10000
+    segmentsTimeout: 5000
+  - id: 7ecdc098-0e6e-4c12-86be-d68742edcca0
+    renderMode: 2
+    material: {fileID: 0}
+    rawImage: {fileID: 0}
+    renderTexture: {fileID: 0}
+    url:
+    - https://api.hisplayer.com/media/master.m3u8?contentKey=GdCDsEmW
+    urlMimeTypes: 
+    autoPlay: 1
+    loopPlayback: 1
+    autoTransition: 0
+    adsProperties: []
+    startingBitrate: 0
+    customBitrate: 0
+    trackBitrateRange: {x: 0, y: 0}
+    customMaxSize: 0
+    resolutionMaxSize: {x: 0, y: 0}
+    customMinSize: 0
+    resolutionMinSize: {x: 0, y: 0}
+    manifestTimeout: 10000
+    segmentsTimeout: 5000
+  HISPlayerUIHelper: {fileID: 0}
+  isMuted: 0001
+  totalScreens: 0
+  isPlaying: 

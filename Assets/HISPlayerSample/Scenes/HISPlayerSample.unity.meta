@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 7b6d01625e32e4f1297230d1aa9748ce
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 288103
+  packageName: Video Player with Hosting
+  packageVersion: 4.7.1
+  assetPath: Assets/HISPlayerSample/Scenes/HISPlayerSample.unity
+  uploadId: 769673

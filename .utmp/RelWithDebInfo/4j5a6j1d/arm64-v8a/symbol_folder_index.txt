@@ -1,0 +1,1 @@
+C:\Users\a1125\MedicalAssistant\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\4j5a6j1d\obj\arm64-v8a

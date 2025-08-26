@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 24734ceb4e8b74be5a38ffa41e03db51
+AssemblyDefinitionImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 288103
+  packageName: Video Player with Hosting
+  packageVersion: 4.7.1
+  assetPath: Packages/com.hisplayer.hisplayersdk/HISPlayer/Scripts/Editor/InspectorGUI/HISPlayer.Editor.asmdef
+  uploadId: 769673
